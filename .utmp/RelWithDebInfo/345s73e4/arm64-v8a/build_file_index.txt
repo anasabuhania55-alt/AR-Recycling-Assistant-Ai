@@ -1,0 +1,2 @@
+D:\AR Recycling Assistant-Ai\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+D:\AR Recycling Assistant-Ai\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
